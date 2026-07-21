@@ -1,3 +1,5 @@
+// Завдання 1: оголосити змінні для кожного примітивного типу
+// (string, number, boolean, null, undefined) і вивести їх у консоль
 const name = "Andrii";
 const age = 25;
 const isStudent = false;
