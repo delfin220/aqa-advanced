@@ -1,0 +1,15 @@
+// Завдання 1: визначити рівень успішності студента за середньою оцінкою
+// за допомогою конструкції if/else
+const averageGrade = 85;
+
+if (averageGrade < 60) {
+  console.log("Незадовільно");
+} else if (averageGrade <= 70) {
+  console.log("Задовільно");
+} else if (averageGrade <= 80) {
+  console.log("Добре");
+} else if (averageGrade <= 90) {
+  console.log("Дуже добре");
+} else {
+  console.log("Відмінно");
+}
